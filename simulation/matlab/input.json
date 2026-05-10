@@ -1,0 +1,10 @@
+{
+  "rsu_id": "RSU_22",
+  "tile_id": "tile_16_118769_32069",
+  "x": 118.7691959,
+  "y": 32.0692899,
+  "speed": 20.705173742722664,
+  "turn_intent": "right",
+  "cache_cap": 12,
+  "algorithm": "HLR-Cache"
+}

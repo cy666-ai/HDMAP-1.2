@@ -1,0 +1,3448 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d20" for="edge" attr.name="junction" attr.type="string" />
+  <key id="d19" for="edge" attr.name="maxspeed" attr.type="string" />
+  <key id="d18" for="edge" attr.name="tunnel" attr.type="string" />
+  <key id="d17" for="edge" attr.name="geometry" attr.type="string" />
+  <key id="d16" for="edge" attr.name="bridge" attr.type="string" />
+  <key id="d15" for="edge" attr.name="travel_time" attr.type="string" />
+  <key id="d14" for="edge" attr.name="speed_kph" attr.type="string" />
+  <key id="d13" for="edge" attr.name="length" attr.type="string" />
+  <key id="d12" for="edge" attr.name="reversed" attr.type="string" />
+  <key id="d11" for="edge" attr.name="oneway" attr.type="string" />
+  <key id="d10" for="edge" attr.name="name" attr.type="string" />
+  <key id="d9" for="edge" attr.name="lanes" attr.type="string" />
+  <key id="d8" for="edge" attr.name="highway" attr.type="string" />
+  <key id="d7" for="edge" attr.name="osmid" attr.type="string" />
+  <key id="d6" for="node" attr.name="highway" attr.type="string" />
+  <key id="d5" for="node" attr.name="x" attr.type="string" />
+  <key id="d4" for="node" attr.name="y" attr.type="string" />
+  <key id="d3" for="graph" attr.name="simplified" attr.type="string" />
+  <key id="d2" for="graph" attr.name="crs" attr.type="string" />
+  <key id="d1" for="graph" attr.name="created_with" attr.type="string" />
+  <key id="d0" for="graph" attr.name="created_date" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="29571632">
+      <data key="d4">32.0754953</data>
+      <data key="d5">118.7622766</data>
+      <data key="d6">bus_stop</data>
+    </node>
+    <node id="29571640">
+      <data key="d4">32.0697742</data>
+      <data key="d5">118.7688154</data>
+    </node>
+    <node id="29571641">
+      <data key="d4">32.0667692</data>
+      <data key="d5">118.7722501</data>
+    </node>
+    <node id="305371123">
+      <data key="d4">32.0613844</data>
+      <data key="d5">118.7788181</data>
+      <data key="d6">traffic_signals</data>
+    </node>
+    <node id="339329838">
+      <data key="d4">32.0866121</data>
+      <data key="d5">118.7493177</data>
+    </node>
+    <node id="778792704">
+      <data key="d4">32.0822068</data>
+      <data key="d5">118.7544705</data>
+    </node>
+    <node id="778792706">
+      <data key="d4">32.0840053</data>
+      <data key="d5">118.7566029</data>
+    </node>
+    <node id="778792707">
+      <data key="d4">32.0874477</data>
+      <data key="d5">118.7607278</data>
+    </node>
+    <node id="778792710">
+      <data key="d4">32.0909965</data>
+      <data key="d5">118.7658636</data>
+    </node>
+    <node id="809920553">
+      <data key="d4">32.0789244</data>
+      <data key="d5">118.7644999</data>
+    </node>
+    <node id="893240990">
+      <data key="d4">32.0802707</data>
+      <data key="d5">118.7844477</data>
+    </node>
+    <node id="893240995">
+      <data key="d4">32.0801674</data>
+      <data key="d5">118.7844962</data>
+    </node>
+    <node id="921410186">
+      <data key="d4">32.0904537</data>
+      <data key="d5">118.7789408</data>
+    </node>
+    <node id="937610730">
+      <data key="d4">32.0921505</data>
+      <data key="d5">118.7808373</data>
+    </node>
+    <node id="937612736">
+      <data key="d4">32.0915157</data>
+      <data key="d5">118.7788282</data>
+      <data key="d6">traffic_signals</data>
+    </node>
+    <node id="937612737">
+      <data key="d4">32.0923106</data>
+      <data key="d5">118.7787105</data>
+    </node>
+    <node id="937612738">
+      <data key="d4">32.0920661</data>
+      <data key="d5">118.7793139</data>
+      <data key="d6">traffic_signals</data>
+    </node>
+    <node id="937612741">
+      <data key="d4">32.0915169</data>
+      <data key="d5">118.7789133</data>
+    </node>
+    <node id="937612742">
+      <data key="d4">32.0923308</data>
+      <data key="d5">118.7788353</data>
+    </node>
+    <node id="937612743">
+      <data key="d4">32.0918414</data>
+      <data key="d5">118.7793347</data>
+    </node>
+    <node id="937612744">
+      <data key="d4">32.0918092</data>
+      <data key="d5">118.7783995</data>
+    </node>
+    <node id="937616285">
+      <data key="d4">32.0934928</data>
+      <data key="d5">118.7786836</data>
+    </node>
+    <node id="937618469">
+      <data key="d4">32.0934844</data>
+      <data key="d5">118.7785718</data>
+    </node>
+    <node id="937620593">
+      <data key="d4">32.0921418</data>
+      <data key="d5">118.7754967</data>
+    </node>
+    <node id="937620607">
+      <data key="d4">32.0918687</data>
+      <data key="d5">118.7766413</data>
+    </node>
+    <node id="937621526">
+      <data key="d4">32.0921316</data>
+      <data key="d5">118.7765671</data>
+    </node>
+    <node id="937622806">
+      <data key="d4">32.0921365</data>
+      <data key="d5">118.7759985</data>
+    </node>
+    <node id="937768364">
+      <data key="d4">32.0922352</data>
+      <data key="d5">118.7810694</data>
+    </node>
+    <node id="937780506">
+      <data key="d4">32.0920996</data>
+      <data key="d5">118.7809251</data>
+    </node>
+    <node id="937860885">
+      <data key="d4">32.0924043</data>
+      <data key="d5">118.7786489</data>
+    </node>
+    <node id="937878220">
+      <data key="d4">32.0904437</data>
+      <data key="d5">118.7787895</data>
+    </node>
+    <node id="937882916">
+      <data key="d4">32.0924871</data>
+      <data key="d5">118.7789061</data>
+    </node>
+    <node id="949658623">
+      <data key="d4">32.0959883</data>
+      <data key="d5">118.7567895</data>
+    </node>
+    <node id="949855689">
+      <data key="d4">32.0943003</data>
+      <data key="d5">118.7667794</data>
+    </node>
+    <node id="949855721">
+      <data key="d4">32.0924011</data>
+      <data key="d5">118.7750611</data>
+    </node>
+    <node id="949889871">
+      <data key="d4">32.0941805</data>
+      <data key="d5">118.7668221</data>
+    </node>
+    <node id="949893739">
+      <data key="d4">32.0942213</data>
+      <data key="d5">118.7666677</data>
+    </node>
+    <node id="949893759">
+      <data key="d4">32.0911449</data>
+      <data key="d5">118.7657145</data>
+    </node>
+    <node id="949893768">
+      <data key="d4">32.0921422</data>
+      <data key="d5">118.766057</data>
+    </node>
+    <node id="949917606">
+      <data key="d4">32.089784</data>
+      <data key="d5">118.7677493</data>
+    </node>
+    <node id="949961680">
+      <data key="d4">32.0892501</data>
+      <data key="d5">118.7787887</data>
+    </node>
+    <node id="949961691">
+      <data key="d4">32.0891556</data>
+      <data key="d5">118.7787915</data>
+    </node>
+    <node id="1038066668">
+      <data key="d4">32.0648007</data>
+      <data key="d5">118.7788912</data>
+    </node>
+    <node id="1038201629">
+      <data key="d4">32.0797489</data>
+      <data key="d5">118.7789708</data>
+    </node>
+    <node id="1038201637">
+      <data key="d4">32.0795314</data>
+      <data key="d5">118.7789779</data>
+    </node>
+    <node id="1038205827">
+      <data key="d4">32.079746</data>
+      <data key="d5">118.778766</data>
+    </node>
+    <node id="1038205828">
+      <data key="d4">32.0795219</data>
+      <data key="d5">118.7787768</data>
+    </node>
+    <node id="1038236651">
+      <data key="d4">32.0792609</data>
+      <data key="d5">118.7673941</data>
+    </node>
+    <node id="1038237006">
+      <data key="d4">32.0744925</data>
+      <data key="d5">118.7674106</data>
+    </node>
+    <node id="1038241978">
+      <data key="d4">32.0784687</data>
+      <data key="d5">118.7637725</data>
+    </node>
+    <node id="1038241984">
+      <data key="d4">32.0797677</data>
+      <data key="d5">118.7627384</data>
+    </node>
+    <node id="1038241997">
+      <data key="d4">32.0711078</data>
+      <data key="d5">118.7711946</data>
+    </node>
+    <node id="1067135951">
+      <data key="d4">32.079839</data>
+      <data key="d5">118.7572268</data>
+    </node>
+    <node id="1067141181">
+      <data key="d4">32.085743</data>
+      <data key="d5">118.7503359</data>
+    </node>
+    <node id="1067141182">
+      <data key="d4">32.0803029</data>
+      <data key="d5">118.7674055</data>
+    </node>
+    <node id="1067141183">
+      <data key="d4">32.0802124</data>
+      <data key="d5">118.7626702</data>
+    </node>
+    <node id="1067141188">
+      <data key="d4">32.080173</data>
+      <data key="d5">118.7622557</data>
+    </node>
+    <node id="1067152448">
+      <data key="d4">32.0854021</data>
+      <data key="d5">118.7673987</data>
+    </node>
+    <node id="1067152470">
+      <data key="d4">32.0891524</data>
+      <data key="d5">118.7747261</data>
+    </node>
+    <node id="1067152478">
+      <data key="d4">32.0796956</data>
+      <data key="d5">118.7754259</data>
+    </node>
+    <node id="1067152497">
+      <data key="d4">32.0853003</data>
+      <data key="d5">118.7749609</data>
+    </node>
+    <node id="1067152499">
+      <data key="d4">32.0852571</data>
+      <data key="d5">118.7787821</data>
+    </node>
+    <node id="1218636291">
+      <data key="d4">32.0891759</data>
+      <data key="d5">118.7771352</data>
+    </node>
+    <node id="1218636293">
+      <data key="d4">32.0868644</data>
+      <data key="d5">118.7787861</data>
+    </node>
+    <node id="1218636296">
+      <data key="d4">32.0867464</data>
+      <data key="d5">118.7748744</data>
+    </node>
+    <node id="1545357307">
+      <data key="d4">32.0912731</data>
+      <data key="d5">118.7787472</data>
+    </node>
+    <node id="1545357308">
+      <data key="d4">32.0912757</data>
+      <data key="d5">118.7789924</data>
+    </node>
+    <node id="1545357323">
+      <data key="d4">32.0919867</data>
+      <data key="d5">118.7806767</data>
+    </node>
+    <node id="1545357326">
+      <data key="d4">32.0920297</data>
+      <data key="d5">118.7811357</data>
+    </node>
+    <node id="1777196723">
+      <data key="d4">32.0731946</data>
+      <data key="d5">118.7550614</data>
+    </node>
+    <node id="1777196752">
+      <data key="d4">32.0734904</data>
+      <data key="d5">118.7550111</data>
+    </node>
+    <node id="2515884717">
+      <data key="d4">32.0892325</data>
+      <data key="d5">118.7747201</data>
+    </node>
+    <node id="2520622439">
+      <data key="d4">32.0794562</data>
+      <data key="d5">118.7630233</data>
+    </node>
+    <node id="2593548635">
+      <data key="d4">32.0740204</data>
+      <data key="d5">118.7581232</data>
+    </node>
+    <node id="2593548653">
+      <data key="d4">32.0739392</data>
+      <data key="d5">118.7581949</data>
+    </node>
+    <node id="2593548685">
+      <data key="d4">32.0786531</data>
+      <data key="d5">118.7636377</data>
+    </node>
+    <node id="2593548686">
+      <data key="d4">32.0765069</data>
+      <data key="d5">118.7610455</data>
+    </node>
+    <node id="2593548691">
+      <data key="d4">32.0794298</data>
+      <data key="d5">118.775457</data>
+    </node>
+    <node id="2602828277">
+      <data key="d4">32.0795407</data>
+      <data key="d5">118.7674004</data>
+    </node>
+    <node id="2602857730">
+      <data key="d4">32.0794213</data>
+      <data key="d5">118.7697993</data>
+    </node>
+    <node id="2847860755">
+      <data key="d4">32.0798302</data>
+      <data key="d5">118.7789743</data>
+    </node>
+    <node id="3064289178">
+      <data key="d4">32.0834474</data>
+      <data key="d5">118.7787723</data>
+    </node>
+    <node id="3199829580">
+      <data key="d4">32.0868666</data>
+      <data key="d5">118.7789885</data>
+    </node>
+    <node id="3199829581">
+      <data key="d4">32.0852564</data>
+      <data key="d5">118.7789858</data>
+    </node>
+    <node id="3206148227">
+      <data key="d4">32.0892592</data>
+      <data key="d5">118.7771309</data>
+    </node>
+    <node id="3239093497">
+      <data key="d4">32.0763422</data>
+      <data key="d5">118.7612388</data>
+    </node>
+    <node id="3239093499">
+      <data key="d4">32.0667123</data>
+      <data key="d5">118.7721935</data>
+    </node>
+    <node id="3240518501">
+      <data key="d4">32.0922253</data>
+      <data key="d5">118.7756906</data>
+    </node>
+    <node id="3240618297">
+      <data key="d4">32.089869</data>
+      <data key="d5">118.7677956</data>
+    </node>
+    <node id="3260948091">
+      <data key="d4">32.0892598</data>
+      <data key="d5">118.7789269</data>
+    </node>
+    <node id="3260948092">
+      <data key="d4">32.089153</data>
+      <data key="d5">118.7789454</data>
+    </node>
+    <node id="3276827491">
+      <data key="d4">32.0924907</data>
+      <data key="d5">118.7747922</data>
+    </node>
+    <node id="3276827493">
+      <data key="d4">32.0923927</data>
+      <data key="d5">118.774713</data>
+    </node>
+    <node id="3311940056">
+      <data key="d4">32.069346</data>
+      <data key="d5">118.7692663</data>
+    </node>
+    <node id="3496207357">
+      <data key="d4">32.0793513</data>
+      <data key="d5">118.7713455</data>
+    </node>
+    <node id="3709080252">
+      <data key="d4">32.0834486</data>
+      <data key="d5">118.7789827</data>
+    </node>
+    <node id="3763449970">
+      <data key="d4">32.0796294</data>
+      <data key="d5">118.7712631</data>
+    </node>
+    <node id="3763449973">
+      <data key="d4">32.0890874</data>
+      <data key="d5">118.7706177</data>
+    </node>
+    <node id="3763449974">
+      <data key="d4">32.0891668</data>
+      <data key="d5">118.7706095</data>
+    </node>
+    <node id="3881440583">
+      <data key="d4">32.0797603</data>
+      <data key="d5">118.7793236</data>
+    </node>
+    <node id="3881440586">
+      <data key="d4">32.079508</data>
+      <data key="d5">118.7793423</data>
+    </node>
+    <node id="3881442031">
+      <data key="d4">32.0795037</data>
+      <data key="d5">118.7783564</data>
+    </node>
+    <node id="3881442034">
+      <data key="d4">32.0797284</data>
+      <data key="d5">118.7782724</data>
+    </node>
+    <node id="3906438550">
+      <data key="d4">32.0759215</data>
+      <data key="d5">118.7787886</data>
+    </node>
+    <node id="4148126144">
+      <data key="d4">32.0832279</data>
+      <data key="d5">118.7751334</data>
+    </node>
+    <node id="4226753210">
+      <data key="d4">32.0692899</data>
+      <data key="d5">118.7691959</data>
+    </node>
+    <node id="4226753222">
+      <data key="d4">32.0761247</data>
+      <data key="d5">118.7614865</data>
+    </node>
+    <node id="4226753229">
+      <data key="d4">32.0867243</data>
+      <data key="d5">118.7490638</data>
+    </node>
+    <node id="4226753231">
+      <data key="d4">32.0737824</data>
+      <data key="d5">118.7639323</data>
+    </node>
+    <node id="4226753233">
+      <data key="d4">32.0764005</data>
+      <data key="d5">118.7609277</data>
+    </node>
+    <node id="4226753235">
+      <data key="d4">32.0798003</data>
+      <data key="d5">118.7803059</data>
+    </node>
+    <node id="4226753237">
+      <data key="d4">32.0701313</data>
+      <data key="d5">118.76833</data>
+    </node>
+    <node id="4226753240">
+      <data key="d4">32.0856132</data>
+      <data key="d5">118.7503654</data>
+    </node>
+    <node id="4226753244">
+      <data key="d4">32.0762359</data>
+      <data key="d5">118.7611127</data>
+    </node>
+    <node id="4226753247">
+      <data key="d4">32.0752649</data>
+      <data key="d5">118.7622097</data>
+    </node>
+    <node id="4226753249">
+      <data key="d4">32.0706356</data>
+      <data key="d5">118.7678706</data>
+    </node>
+    <node id="4226753258">
+      <data key="d4">32.0795049</data>
+      <data key="d5">118.7798927</data>
+    </node>
+    <node id="4226779495">
+      <data key="d4">32.0869372</data>
+      <data key="d5">118.7787863</data>
+    </node>
+    <node id="4226779501">
+      <data key="d4">32.0869418</data>
+      <data key="d5">118.7789886</data>
+    </node>
+    <node id="4226779503">
+      <data key="d4">32.0893741</data>
+      <data key="d5">118.7787842</data>
+    </node>
+    <node id="4226779508">
+      <data key="d4">32.0893729</data>
+      <data key="d5">118.7789243</data>
+    </node>
+    <node id="4226779509">
+      <data key="d4">32.0868068</data>
+      <data key="d5">118.7748707</data>
+    </node>
+    <node id="4226859399">
+      <data key="d4">32.0821076</data>
+      <data key="d5">118.7543547</data>
+    </node>
+    <node id="4226859404">
+      <data key="d4">32.082193</data>
+      <data key="d5">118.7542545</data>
+    </node>
+    <node id="4226859422">
+      <data key="d4">32.0822983</data>
+      <data key="d5">118.7543626</data>
+    </node>
+    <node id="4226875673">
+      <data key="d4">32.0910169</data>
+      <data key="d5">118.7656997</data>
+    </node>
+    <node id="4226876603">
+      <data key="d4">32.0909323</data>
+      <data key="d5">118.7657092</data>
+    </node>
+    <node id="4226876660">
+      <data key="d4">32.0910397</data>
+      <data key="d5">118.7655261</data>
+    </node>
+    <node id="4226876676">
+      <data key="d4">32.0840726</data>
+      <data key="d5">118.7565182</data>
+    </node>
+    <node id="4226876682">
+      <data key="d4">32.0921381</data>
+      <data key="d5">118.7662169</data>
+    </node>
+    <node id="4226876689">
+      <data key="d4">32.0875211</data>
+      <data key="d5">118.7606633</data>
+    </node>
+    <node id="4319069421">
+      <data key="d4">32.0782652</data>
+      <data key="d5">118.7631484</data>
+    </node>
+    <node id="4417139214">
+      <data key="d4">32.0857125</data>
+      <data key="d5">118.7502483</data>
+    </node>
+    <node id="4417143860">
+      <data key="d4">32.0861687</data>
+      <data key="d5">118.7498318</data>
+    </node>
+    <node id="4631597350">
+      <data key="d4">32.0723032</data>
+      <data key="d5">118.7657188</data>
+    </node>
+    <node id="5344286052">
+      <data key="d4">32.0759185</data>
+      <data key="d5">118.7789668</data>
+    </node>
+    <node id="5521715049">
+      <data key="d4">32.0817272</data>
+      <data key="d5">118.7674103</data>
+    </node>
+    <node id="5521715050">
+      <data key="d4">32.08361</data>
+      <data key="d5">118.7674648</data>
+    </node>
+    <node id="5521715067">
+      <data key="d4">32.0794303</data>
+      <data key="d5">118.7654958</data>
+    </node>
+    <node id="5522525838">
+      <data key="d4">32.0823237</data>
+      <data key="d5">118.7623148</data>
+    </node>
+    <node id="6024742246">
+      <data key="d4">32.075963</data>
+      <data key="d5">118.7658655</data>
+    </node>
+    <node id="6312113725">
+      <data key="d4">32.078518</data>
+      <data key="d5">118.7585087</data>
+    </node>
+    <node id="6418701011">
+      <data key="d4">32.0905364</data>
+      <data key="d5">118.7746232</data>
+    </node>
+    <node id="6418701059">
+      <data key="d4">32.0906371</data>
+      <data key="d5">118.7787397</data>
+    </node>
+    <node id="6994417362">
+      <data key="d4">32.0793538</data>
+      <data key="d5">118.7719423</data>
+    </node>
+    <node id="6994417368">
+      <data key="d4">32.0796233</data>
+      <data key="d5">118.7704186</data>
+    </node>
+    <node id="7256930538">
+      <data key="d4">32.0798205</data>
+      <data key="d5">118.7570382</data>
+    </node>
+    <node id="8227329141">
+      <data key="d4">32.0950043</data>
+      <data key="d5">118.7633513</data>
+    </node>
+    <node id="8227329150">
+      <data key="d4">32.0919864</data>
+      <data key="d5">118.7783862</data>
+    </node>
+    <node id="8229089993">
+      <data key="d4">32.0921865</data>
+      <data key="d5">118.7806383</data>
+    </node>
+    <node id="8229103668">
+      <data key="d4">32.0906034</data>
+      <data key="d5">118.7787389</data>
+    </node>
+    <node id="8229103673">
+      <data key="d4">32.0943971</data>
+      <data key="d5">118.7790069</data>
+    </node>
+    <node id="8229103675">
+      <data key="d4">32.0944348</data>
+      <data key="d5">118.7788951</data>
+    </node>
+    <node id="8516261435">
+      <data key="d4">32.0840205</data>
+      <data key="d5">118.7521111</data>
+    </node>
+    <node id="8516261446">
+      <data key="d4">32.0835376</data>
+      <data key="d5">118.7526776</data>
+    </node>
+    <node id="8714801300">
+      <data key="d4">32.0812532</data>
+      <data key="d5">118.7674087</data>
+    </node>
+    <node id="9194942850">
+      <data key="d4">32.0764145</data>
+      <data key="d5">118.7413824</data>
+    </node>
+    <node id="9194942851">
+      <data key="d4">32.0764941</data>
+      <data key="d5">118.7413998</data>
+    </node>
+    <node id="9324306384">
+      <data key="d4">32.0793354</data>
+      <data key="d5">118.770701</data>
+    </node>
+    <node id="9324306385">
+      <data key="d4">32.0793548</data>
+      <data key="d5">118.7720545</data>
+    </node>
+    <node id="9324306386">
+      <data key="d4">32.0794641</data>
+      <data key="d5">118.7727079</data>
+    </node>
+    <node id="9324306387">
+      <data key="d4">32.0795592</data>
+      <data key="d5">118.7726938</data>
+    </node>
+    <node id="9324306388">
+      <data key="d4">32.0796253</data>
+      <data key="d5">118.7718831</data>
+    </node>
+    <node id="9324306389">
+      <data key="d4">32.0796125</data>
+      <data key="d5">118.7707092</data>
+    </node>
+    <node id="9324306390">
+      <data key="d4">32.079517</data>
+      <data key="d5">118.7700126</data>
+    </node>
+    <node id="9699928482">
+      <data key="d4">32.0712905</data>
+      <data key="d5">118.7669064</data>
+    </node>
+    <node id="9699928488">
+      <data key="d4">32.0715394</data>
+      <data key="d5">118.7665097</data>
+    </node>
+    <node id="9699928489">
+      <data key="d4">32.071397</data>
+      <data key="d5">118.7666981</data>
+    </node>
+    <node id="9699928490">
+      <data key="d4">32.0697344</data>
+      <data key="d5">118.7686586</data>
+    </node>
+    <node id="9699928491">
+      <data key="d4">32.0712379</data>
+      <data key="d5">118.7670522</data>
+    </node>
+    <node id="10951684477">
+      <data key="d4">32.0861103</data>
+      <data key="d5">118.7497797</data>
+    </node>
+    <node id="11876544529">
+      <data key="d4">32.0827642</data>
+      <data key="d5">118.7538349</data>
+    </node>
+    <node id="11876544530">
+      <data key="d4">32.0814992</data>
+      <data key="d5">118.7552942</data>
+    </node>
+    <node id="13661769441">
+      <data key="d4">32.0837017</data>
+      <data key="d5">118.7524851</data>
+    </node>
+    <edge source="29571632" target="4226753222" id="0">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">102.17605177170212</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.1305631063021275</data>
+    </edge>
+    <edge source="29571640" target="4226753249" id="0">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">130.76679780414483</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.846007868248689</data>
+    </edge>
+    <edge source="29571641" target="3311940056" id="0">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">401.4333763105504</data>
+      <data key="d14">60.0</data>
+      <data key="d15">24.08600257863302</data>
+    </edge>
+    <edge source="778792704" target="778792706" id="0">
+      <data key="d7">62343856</data>
+      <data key="d8">secondary</data>
+      <data key="d9">3</data>
+      <data key="d10">察哈尔路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">283.468966269054</data>
+      <data key="d14">60.0</data>
+      <data key="d15">17.008137976143242</data>
+    </edge>
+    <edge source="778792704" target="4226859422" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">14.382589019290293</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8629553411574176</data>
+    </edge>
+    <edge source="778792706" target="4226876676" id="0">
+      <data key="d7">91206547</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">铁路北街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">10.93976972242058</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6563861833452348</data>
+    </edge>
+    <edge source="778792706" target="778792707" id="0">
+      <data key="d7">[777614153, 777614154, 777614155, 777614156, 142846716]</data>
+      <data key="d8">secondary</data>
+      <data key="d10">福建路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">545.4684839934451</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7566029 32.0840053, 118.7572442 32.0845405, 118.7576225 32.0848562, 118.7601544 32.0869692, 118.7605327 32.0872849, 118.7607278 32.0874477)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">32.72810903960671</data>
+    </edge>
+    <edge source="778792706" target="1067141188" id="0">
+      <data key="d7">244790143</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">682.0738388522054</data>
+      <data key="d17">LINESTRING (118.7566029 32.0840053, 118.7573122 32.0835166, 118.7580774 32.0828724, 118.7589109 32.0822585, 118.7605442 32.0815833, 118.7609197 32.081356, 118.7618102 32.080547, 118.7622557 32.080173)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">40.92443033113233</data>
+    </edge>
+    <edge source="778792707" target="4226876689" id="0">
+      <data key="d7">424689534</data>
+      <data key="d8">tertiary_link</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">10.175315127532482</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6105189076519489</data>
+    </edge>
+    <edge source="778792707" target="4226876603" id="0">
+      <data key="d7">[81514536, 62343858]</data>
+      <data key="d8">secondary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">608.5715396441448</data>
+      <data key="d17">LINESTRING (118.7607278 32.0874477, 118.7641121 32.0901866, 118.7643336 32.0903236, 118.7649576 32.0906562, 118.7651785 32.0907311, 118.7657092 32.0909323)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">36.51429237864869</data>
+    </edge>
+    <edge source="778792707" target="5522525838" id="0">
+      <data key="d7">[244790144, 244790138, 89566364]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">广东路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">589.0541939680296</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7607278 32.0874477, 118.7616155 32.0857301, 118.7621217 32.0834708, 118.7621668 32.0832029, 118.7623148 32.0823237)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">35.343251638081775</data>
+    </edge>
+    <edge source="778792707" target="778792706" id="0">
+      <data key="d7">[777614153, 777614154, 777614155, 777614156, 142846716]</data>
+      <data key="d8">secondary</data>
+      <data key="d10">福建路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">545.4684839934451</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7607278 32.0874477, 118.7605327 32.0872849, 118.7601544 32.0869692, 118.7576225 32.0848562, 118.7572442 32.0845405, 118.7566029 32.0840053)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">32.72810903960671</data>
+    </edge>
+    <edge source="778792710" target="4226875673" id="0">
+      <data key="d7">777614168</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">15.605948995592199</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9363569397355319</data>
+    </edge>
+    <edge source="778792710" target="4226876682" id="0">
+      <data key="d7">[777614169, 81514539, 81514535]</data>
+      <data key="d8">tertiary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">131.2309524736314</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7658636 32.0909965, 118.7660878 32.0916849, 118.7661759 32.0919943, 118.7662169 32.0921381)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.873857148417883</data>
+    </edge>
+    <edge source="809920553" target="1038236651" id="0">
+      <data key="d7">253432200</data>
+      <data key="d8">primary</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">275.23903183239855</data>
+      <data key="d17">LINESTRING (118.7644999 32.0789244, 118.764614 32.0789857, 118.7647361 32.0790333, 118.7648233 32.0790597, 118.7652641 32.0791891, 118.766182 32.0792992, 118.7673941 32.0792609)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.514341909943916</data>
+    </edge>
+    <edge source="893240990" target="9324306387" id="0">
+      <data key="d7">[89565795, 253432196]</data>
+      <data key="d8">trunk</data>
+      <data key="d19">60</data>
+      <data key="d10">['玄武湖隧道', '内环北线']</data>
+      <data key="d11">True</data>
+      <data key="d18">yes</data>
+      <data key="d12">False</data>
+      <data key="d13">1110.23379576565</data>
+      <data key="d17">LINESTRING (118.7844477 32.0802707, 118.7830942 32.0798717, 118.7807009 32.0797172, 118.7759495 32.0796131, 118.7745819 32.0795907, 118.7726938 32.0795592)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">66.61402774593901</data>
+    </edge>
+    <edge source="921410186" target="937612741" id="0">
+      <data key="d7">[89561072, 884923087]</data>
+      <data key="d8">primary_link</data>
+      <data key="d9">2</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">118.25099426088747</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7789408 32.0904537, 118.7789027 32.0906175, 118.778906 32.0907868, 118.7789133 32.0915169)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.095059655653248</data>
+    </edge>
+    <edge source="921410186" target="1545357308" id="0">
+      <data key="d7">[884923088, 884923089, 142609854]</data>
+      <data key="d8">primary</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">91.53152687491138</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7789408 32.0904537, 118.7789825 32.0906039, 118.7789871 32.0907888, 118.7789873 32.091115, 118.7789924 32.0912757)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.491891612494683</data>
+    </edge>
+    <edge source="937610730" target="937622806" id="0">
+      <data key="d7">[80357931, 80341463]</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d9">['3', '2']</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">455.8364627070082</data>
+      <data key="d17">LINESTRING (118.7808373 32.0921505, 118.7795967 32.0920151, 118.7791534 32.0919738, 118.7788682 32.0919553, 118.7786216 32.0919371, 118.7781798 32.091921, 118.7780808 32.0919228, 118.7776272 32.0919253, 118.7771737 32.0919494, 118.7767705 32.0920021, 118.7766656 32.0920158, 118.776319 32.0920681, 118.7759985 32.0921365)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">27.35018776242049</data>
+    </edge>
+    <edge source="937612736" target="937612741" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">8.017916833275518</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.4810750099965311</data>
+    </edge>
+    <edge source="937612736" target="937878220" id="0">
+      <data key="d7">[81536611, 884923086]</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary_link</data>
+      <data key="d9">2</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">119.25686870653409</data>
+      <data key="d17">LINESTRING (118.7788282 32.0915157, 118.7788275 32.0909169, 118.7788281 32.0907997, 118.7788209 32.0906142, 118.7787895 32.0904437)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.155412122392046</data>
+    </edge>
+    <edge source="937612737" target="8227329150" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">47.25340938967588</data>
+      <data key="d17">LINESTRING (118.7787105 32.0923106, 118.7785926 32.0922614, 118.7784947 32.0921871, 118.7784241 32.0920931, 118.7783862 32.0919864)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.835204563380553</data>
+    </edge>
+    <edge source="937612738" target="937612742" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">53.84296539951472</data>
+      <data key="d17">LINESTRING (118.7793139 32.0920661, 118.7792387 32.0921783, 118.7791259 32.092265, 118.7789868 32.0923176, 118.7788353 32.0923308)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.230577923970883</data>
+    </edge>
+    <edge source="937612741" target="937612743" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">53.645857200890994</data>
+      <data key="d17">LINESTRING (118.7789133 32.0915169, 118.7790597 32.0915504, 118.7791866 32.0916208, 118.7792814 32.0917211, 118.7793347 32.0918414)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.21875143205346</data>
+    </edge>
+    <edge source="937612742" target="937612737" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">11.969266383070764</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.7181559829842459</data>
+    </edge>
+    <edge source="937612742" target="937616285" id="0">
+      <data key="d7">[884923092, 80340895]</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary_link</data>
+      <data key="d10">中央北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">129.99656311784605</data>
+      <data key="d17">LINESTRING (118.7788353 32.0923308, 118.7787491 32.0928326, 118.7787327 32.0929491, 118.7786978 32.0931968, 118.7786836 32.0934928)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.7997937870707625</data>
+    </edge>
+    <edge source="937612743" target="1545357323" id="0">
+      <data key="d7">141166597</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">127.45016707644717</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.647010024586831</data>
+    </edge>
+    <edge source="937612743" target="937612738" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">25.062250494154085</data>
+      <data key="d17">LINESTRING (118.7793347 32.0918414, 118.779343 32.091955, 118.7793139 32.0920661)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.5037350296492453</data>
+    </edge>
+    <edge source="937612744" target="937612736" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">51.923741824656474</data>
+      <data key="d17">LINESTRING (118.7783995 32.0918092, 118.778461 32.0916969, 118.7785594 32.0916054, 118.7786857 32.0915431, 118.7788282 32.0915157)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.115424509479389</data>
+    </edge>
+    <edge source="937616285" target="8229103673" id="0">
+      <data key="d7">[80341116, 884923095]</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">105.06468508812682</data>
+      <data key="d18">yes</data>
+      <data key="d17">LINESTRING (118.7786836 32.0934928, 118.7787122 32.0936487, 118.7787342 32.0937701, 118.7788155 32.0939962, 118.7789123 32.0941967, 118.7790069 32.0943971)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.303881105287609</data>
+    </edge>
+    <edge source="937618469" target="937860885" id="0">
+      <data key="d7">80366877</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">120.32122314826015</data>
+      <data key="d17">LINESTRING (118.7785718 32.0934844, 118.7785257 32.0931794, 118.7785442 32.0929709, 118.7785751 32.0927771, 118.778592 32.0926456, 118.7786296 32.0924626, 118.7786489 32.0924043)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.219273388895608</data>
+    </edge>
+    <edge source="937618469" target="937612737" id="0">
+      <data key="d7">[80341171, 884923093]</data>
+      <data key="d8">primary_link</data>
+      <data key="d10">中央北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">131.17315299298903</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7785718 32.0934844, 118.778586 32.0931884, 118.778622 32.0929329, 118.7786373 32.0928242, 118.7787105 32.0923106)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.870389179579343</data>
+    </edge>
+    <edge source="937620593" target="937620607" id="0">
+      <data key="d7">80341338</data>
+      <data key="d8">secondary</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">112.02058341454132</data>
+      <data key="d17">LINESTRING (118.7754967 32.0921418, 118.7757248 32.0920738, 118.7760001 32.0919949, 118.7763879 32.0919176, 118.7766413 32.0918687)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.721235004872479</data>
+    </edge>
+    <edge source="937620593" target="937780506" id="0">
+      <data key="d7">[80341461, 80341462]</data>
+      <data key="d8">primary</data>
+      <data key="d9">['3', '2']</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">511.3980768863442</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7754967 32.0921418, 118.7757347 32.0921125, 118.7760222 32.0920442, 118.7763978 32.0919774, 118.7766574 32.0919381, 118.7769589 32.091891, 118.7772649 32.0918674, 118.7776405 32.0918517, 118.7779512 32.0918438, 118.7781831 32.091836, 118.7786282 32.0918556, 118.7793854 32.0919193, 118.7799365 32.091991, 118.7803793 32.0920369, 118.7809251 32.0920996)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">30.683884613180652</data>
+    </edge>
+    <edge source="937620607" target="1545357307" id="0">
+      <data key="d7">141166604</data>
+      <data key="d8">secondary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">209.14783711998444</data>
+      <data key="d17">LINESTRING (118.7766413 32.0918687, 118.7769582 32.0917423, 118.7776418 32.0917063, 118.7782936 32.0917131, 118.7787472 32.0912731)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.548870227199068</data>
+    </edge>
+    <edge source="937620607" target="937612744" id="0">
+      <data key="d7">[141166593, 884923655]</data>
+      <data key="d8">primary_link</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">165.7619273498938</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7766413 32.0918687, 118.7769572 32.0918191, 118.7773305 32.0917953, 118.7776525 32.0917844, 118.7779647 32.0917822, 118.7783995 32.0918092)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">9.945715640993628</data>
+    </edge>
+    <edge source="937621526" target="3240518501" id="0">
+      <data key="d7">141166591</data>
+      <data key="d8">secondary</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">83.2244405301226</data>
+      <data key="d17">LINESTRING (118.7765671 32.0921316, 118.7762503 32.0921952, 118.7756906 32.0922253)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.993466431807357</data>
+    </edge>
+    <edge source="937622806" target="3240518501" id="0">
+      <data key="d7">424873689</data>
+      <data key="d8">primary</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">30.64000068335909</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.8384000410015455</data>
+    </edge>
+    <edge source="937768364" target="937882916" id="0">
+      <data key="d7">142609859</data>
+      <data key="d8">secondary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">205.70671441910758</data>
+      <data key="d17">LINESTRING (118.7810694 32.0922352, 118.7807866 32.0922615, 118.7796093 32.0921559, 118.7793843 32.0921319, 118.7789061 32.0924871)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.342402865146456</data>
+    </edge>
+    <edge source="937860885" target="1545357307" id="0">
+      <data key="d7">74663697</data>
+      <data key="d8">primary</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">126.12429112684269</data>
+      <data key="d17">LINESTRING (118.7786489 32.0924043, 118.7787585 32.0922211, 118.7788183 32.0920474, 118.7788326 32.0917888, 118.7788311 32.0916881, 118.7788184 32.0916058, 118.7787924 32.0915118, 118.7787514 32.0914085, 118.7787486 32.0913554, 118.7787472 32.0912731)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.567457467610562</data>
+    </edge>
+    <edge source="937860885" target="937621526" id="0">
+      <data key="d7">141166601</data>
+      <data key="d8">secondary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">198.4438057111709</data>
+      <data key="d17">LINESTRING (118.7786489 32.0924043, 118.778291 32.0920588, 118.7776392 32.0920633, 118.7770085 32.0921126, 118.7765671 32.0921316)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">11.906628342670254</data>
+    </edge>
+    <edge source="937878220" target="4226779503" id="0">
+      <data key="d7">142609853</data>
+      <data key="d8">primary</data>
+      <data key="d9">5</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">118.93530957710756</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.136118574626454</data>
+    </edge>
+    <edge source="937882916" target="937616285" id="0">
+      <data key="d7">80341116</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">113.77623098875</data>
+      <data key="d17">LINESTRING (118.7789061 32.0924871, 118.7788926 32.0925883, 118.7788636 32.0927507, 118.7788364 32.0929325, 118.7787943 32.0932084, 118.7786836 32.0934928)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.826573859325</data>
+    </edge>
+    <edge source="949658623" target="8227329141" id="0">
+      <data key="d7">81512933</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">627.7337518724316</data>
+      <data key="d17">LINESTRING (118.7567895 32.0959883, 118.7572127 32.0960227, 118.7581446 32.0959918, 118.758637 32.0959922, 118.7590401 32.095989, 118.7593793 32.0959584, 118.7597237 32.0959119, 118.7600064 32.0958525, 118.76033 32.0957784, 118.7606494 32.0957044, 118.7609631 32.095618, 118.7612948 32.095525, 118.7619414 32.0953538, 118.7633513 32.0950043)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">37.6640251123459</data>
+    </edge>
+    <edge source="949855689" target="949893739" id="0">
+      <data key="d7">81514600</data>
+      <data key="d8">tertiary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">13.707127354123307</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8224276412473984</data>
+    </edge>
+    <edge source="949855721" target="3240518501" id="0">
+      <data key="d7">424873689</data>
+      <data key="d8">primary</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">62.440093531307106</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.7464056118784264</data>
+    </edge>
+    <edge source="949855721" target="3276827491" id="0">
+      <data key="d7">81513052</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">27.220211434573333</data>
+      <data key="d17">LINESTRING (118.7750611 32.0924011, 118.7748331 32.0924811, 118.7747922 32.0924907)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.6332126860744</data>
+    </edge>
+    <edge source="949889871" target="949855689" id="0">
+      <data key="d7">198487633</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">13.915222304193609</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8349133382516165</data>
+    </edge>
+    <edge source="949889871" target="3276827493" id="0">
+      <data key="d7">81513193</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">769.4672806725932</data>
+      <data key="d17">LINESTRING (118.7668221 32.0941805, 118.767141 32.0940879, 118.768303 32.0936681, 118.7690964 32.0933822, 118.7698918 32.0930799, 118.77018 32.0929723, 118.7706231 32.0928393, 118.7710067 32.0927555, 118.7713622 32.092695, 118.7717894 32.0926654, 118.7724057 32.092637, 118.7729259 32.0925965, 118.7735641 32.0925403, 118.7740204 32.0925053, 118.7744977 32.0924395, 118.7746828 32.0923993, 118.774713 32.0923927)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">46.16803684035559</data>
+    </edge>
+    <edge source="949893739" target="949889871" id="0">
+      <data key="d7">81512933</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">15.235880283347964</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9141528170008778</data>
+    </edge>
+    <edge source="949893739" target="949893768" id="0">
+      <data key="d7">81514600</data>
+      <data key="d8">tertiary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">238.23620532924065</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.29417231975444</data>
+    </edge>
+    <edge source="949893759" target="4226876660" id="0">
+      <data key="d7">81514599</data>
+      <data key="d8">tertiary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">21.256433331536005</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.2753859998921604</data>
+    </edge>
+    <edge source="949893759" target="4226875673" id="0">
+      <data key="d7">81515929</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">14.301095883662846</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8580657530197707</data>
+    </edge>
+    <edge source="949893768" target="949893759" id="0">
+      <data key="d7">[81514601, 81514599]</data>
+      <data key="d16">yes</data>
+      <data key="d8">tertiary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">115.49329073582074</data>
+      <data key="d17">LINESTRING (118.766057 32.0921422, 118.7659023 32.0916344, 118.7657145 32.0911449)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.929597444149244</data>
+    </edge>
+    <edge source="949917606" target="3240618297" id="0">
+      <data key="d7">89565794</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">10.409480082748914</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6245688049649348</data>
+    </edge>
+    <edge source="949917606" target="3763449973" id="0">
+      <data key="d7">[81539176, 81515929]</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">281.1049551625782</data>
+      <data key="d17">LINESTRING (118.7677493 32.089784, 118.7679937 32.0896607, 118.7685196 32.0894139, 118.768862 32.0892861, 118.7690004 32.0892397, 118.76923 32.089188, 118.7694644 32.0891473, 118.7696662 32.0891133, 118.7698447 32.089095, 118.7700718 32.0890817, 118.7703174 32.0890731, 118.7706177 32.0890874)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.866297309754692</data>
+    </edge>
+    <edge source="949917606" target="1067152448" id="0">
+      <data key="d7">89565794</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">488.36396105090483</data>
+      <data key="d17">LINESTRING (118.7677493 32.089784, 118.7674643 32.0887372, 118.7673033 32.0877555, 118.7673033 32.0872647, 118.7673784 32.0858284, 118.7673987 32.0854021)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">29.30183766305429</data>
+    </edge>
+    <edge source="949961680" target="949961691" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">10.511245701654866</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.630674742099292</data>
+    </edge>
+    <edge source="949961680" target="3206148227" id="0">
+      <data key="d7">81517539</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">156.17943194937607</data>
+      <data key="d17">LINESTRING (118.7787887 32.0892501, 118.7777198 32.0892653, 118.7771309 32.0892592)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">9.370765916962563</data>
+    </edge>
+    <edge source="949961691" target="3260948092" id="0">
+      <data key="d7">81517540</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">14.501335862632121</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8700801517579273</data>
+    </edge>
+    <edge source="949961691" target="4226779495" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">246.67566017126583</data>
+      <data key="d17">LINESTRING (118.7787915 32.0891556, 118.7787915 32.0890199, 118.7787863 32.0869372)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.80053961027595</data>
+    </edge>
+    <edge source="1038066668" target="5344286052" id="0">
+      <data key="d7">89562363</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">1236.2652252743808</data>
+      <data key="d17">LINESTRING (118.7788912 32.0648007, 118.7789053 32.0656772, 118.7789237 32.0668273, 118.7789481 32.0701491, 118.7789524 32.0713475, 118.7789544 32.0713898, 118.7789624 32.0721947, 118.7789601 32.0736986, 118.7789533 32.0743859, 118.7789668 32.0759185)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">74.17591351646286</data>
+    </edge>
+    <edge source="1038201629" target="2847860755" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">9.046172608528517</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.542770356511711</data>
+    </edge>
+    <edge source="1038201629" target="1038205827" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">19.298269044797355</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.1578961426878411</data>
+    </edge>
+    <edge source="1038201637" target="1038201629" id="0">
+      <data key="d7">558851275</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">24.194180147908533</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.451650808874512</data>
+    </edge>
+    <edge source="1038201637" target="3881440586" id="0">
+      <data key="d7">558851276</data>
+      <data key="d8">trunk_link</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">34.431097626806995</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.06586585760842</data>
+    </edge>
+    <edge source="1038205827" target="1038205828" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">24.939584879705734</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.496375092782344</data>
+    </edge>
+    <edge source="1038205827" target="3881442034" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">46.54651485777148</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.7927908914662884</data>
+    </edge>
+    <edge source="1038205828" target="1038201637" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">18.976443389018062</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.1385866033410839</data>
+    </edge>
+    <edge source="1038205828" target="3906438550" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">400.34832317183555</data>
+      <data key="d14">60.0</data>
+      <data key="d15">24.020899390310134</data>
+    </edge>
+    <edge source="1038236651" target="2602828277" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">31.118045998938232</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.8670827599362938</data>
+    </edge>
+    <edge source="1038236651" target="9324306384" id="0">
+      <data key="d7">[253432200, 75659953, 1096484365, 1096484366]</data>
+      <data key="d8">primary</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">311.67675868821755</data>
+      <data key="d9">4</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7673941 32.0792609, 118.768516 32.0792816, 118.7691989 32.0792984, 118.7697305 32.0793115, 118.770701 32.0793354)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">18.700605521293053</data>
+    </edge>
+    <edge source="1038237006" target="6024742246" id="0">
+      <data key="d7">89566365</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">马台街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">218.92974541292534</data>
+      <data key="d17">LINESTRING (118.7674106 32.0744925, 118.7663766 32.0754782, 118.7659515 32.0758834, 118.7658655 32.075963)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.13578472477552</data>
+    </edge>
+    <edge source="1038237006" target="1038241997" id="0">
+      <data key="d7">89566365</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">马台街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">518.4315341265864</data>
+      <data key="d17">LINESTRING (118.7674106 32.0744925, 118.7686766 32.0736106, 118.7694277 32.0731106, 118.7699748 32.0725015, 118.7702763 32.0722081, 118.7703348 32.0721512, 118.7705542 32.0719378, 118.7710799 32.0713559, 118.7711793 32.0711506, 118.7711946 32.0711078)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">31.105892047595184</data>
+    </edge>
+    <edge source="1038241978" target="2593548685" id="0">
+      <data key="d7">142846717</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">24.11915981932003</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.4471495891592019</data>
+    </edge>
+    <edge source="1038241978" target="809920553" id="0">
+      <data key="d7">253432200</data>
+      <data key="d8">primary</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">85.23215145707995</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.113929087424797</data>
+    </edge>
+    <edge source="1038241978" target="6024742246" id="0">
+      <data key="d7">89566365</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">马台街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">341.34757980976644</data>
+      <data key="d17">LINESTRING (118.7637725 32.0784687, 118.7640096 32.0781198, 118.7651469 32.0766652, 118.7658655 32.075963)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">20.480854788585987</data>
+    </edge>
+    <edge source="1038241984" target="1067141183" id="0">
+      <data key="d7">89566364</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">广东路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">49.864189542717895</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.9918513725630738</data>
+    </edge>
+    <edge source="1038241984" target="1067141188" id="0">
+      <data key="d7">244790143</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">64.02609874910016</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.8415659249460097</data>
+    </edge>
+    <edge source="1038241984" target="2520622439" id="0">
+      <data key="d7">244790143</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">43.82069379976714</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.6292416279860285</data>
+    </edge>
+    <edge source="1038241997" target="1038237006" id="0">
+      <data key="d7">89566365</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">马台街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">518.4315341265864</data>
+      <data key="d17">LINESTRING (118.7711946 32.0711078, 118.7711793 32.0711506, 118.7710799 32.0713559, 118.7705542 32.0719378, 118.7703348 32.0721512, 118.7702763 32.0722081, 118.7699748 32.0725015, 118.7694277 32.0731106, 118.7686766 32.0736106, 118.7674106 32.0744925)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">31.105892047595184</data>
+    </edge>
+    <edge source="1067135951" target="11876544530" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">259.2932827258762</data>
+      <data key="d14">60.0</data>
+      <data key="d15">15.557596963552573</data>
+    </edge>
+    <edge source="1067141181" target="4417143860" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">67.0530084296861</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.023180505781166</data>
+    </edge>
+    <edge source="1067141182" target="2602828277" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">84.75425490583612</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.085255294350167</data>
+    </edge>
+    <edge source="1067141182" target="8714801300" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">105.66911816181332</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.3401470897087995</data>
+    </edge>
+    <edge source="1067141183" target="5522525838" id="0">
+      <data key="d7">89566364</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">广东路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">237.14202688639375</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.228521613183625</data>
+    </edge>
+    <edge source="1067141183" target="1038241984" id="0">
+      <data key="d7">89566364</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">广东路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">49.864189542717895</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.9918513725630738</data>
+    </edge>
+    <edge source="1067141188" target="1038241984" id="0">
+      <data key="d7">244790143</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">64.02609874910016</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.8415659249460097</data>
+    </edge>
+    <edge source="1067141188" target="778792706" id="0">
+      <data key="d7">244790143</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">682.0738388522054</data>
+      <data key="d17">LINESTRING (118.7622557 32.080173, 118.7618102 32.080547, 118.7609197 32.081356, 118.7605442 32.0815833, 118.7589109 32.0822585, 118.7580774 32.0828724, 118.7573122 32.0835166, 118.7566029 32.0840053)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">40.92443033113233</data>
+    </edge>
+    <edge source="1067152448" target="5521715050" id="0">
+      <data key="d7">89565794</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">199.3699908534142</data>
+      <data key="d17">LINESTRING (118.7673987 32.0854021, 118.7674276 32.0850938, 118.7674643 32.0840559, 118.7674648 32.08361)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">11.962199451204851</data>
+    </edge>
+    <edge source="1067152448" target="949917606" id="0">
+      <data key="d7">89565794</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">488.36396105090483</data>
+      <data key="d17">LINESTRING (118.7673987 32.0854021, 118.7673784 32.0858284, 118.7673033 32.0872647, 118.7673033 32.0877555, 118.7674643 32.0887372, 118.7677493 32.089784)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">29.30183766305429</data>
+    </edge>
+    <edge source="1067152470" target="2515884717" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">8.924643959174896</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.5354786375504937</data>
+    </edge>
+    <edge source="1067152470" target="4226779509" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">261.17469563871174</data>
+      <data key="d14">60.0</data>
+      <data key="d15">15.670481738322707</data>
+    </edge>
+    <edge source="1067152470" target="1218636291" id="0">
+      <data key="d7">[81539176, 81517540]</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">226.96904506666422</data>
+      <data key="d17">LINESTRING (118.7747261 32.0891524, 118.7748141 32.089151, 118.7750072 32.0891521, 118.7762479 32.089169, 118.7771352 32.0891759)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.618142703999853</data>
+    </edge>
+    <edge source="1067152478" target="9324306388" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">333.8826687243396</data>
+      <data key="d17">LINESTRING (118.7754259 32.0796956, 118.7731691 32.0796595, 118.7718831 32.0796253)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">20.032960123460377</data>
+    </edge>
+    <edge source="1067152478" target="4148126144" id="0">
+      <data key="d7">[91830549, 1191601261, 1191601262]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">393.7399654905502</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7754259 32.0796956, 118.7754046 32.0799371, 118.7753907 32.0801294, 118.7753324 32.0808253, 118.7751334 32.0832279)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">23.624397929433016</data>
+    </edge>
+    <edge source="1067152497" target="1218636296" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">161.00557536714234</data>
+      <data key="d14">60.0</data>
+      <data key="d15">9.66033452202854</data>
+    </edge>
+    <edge source="1067152497" target="4148126144" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">231.0130427717326</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.860782566303955</data>
+    </edge>
+    <edge source="1067152499" target="3064289178" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">201.23186108164197</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.073911664898517</data>
+    </edge>
+    <edge source="1218636291" target="949961691" id="0">
+      <data key="d7">81517540</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">156.05132180617957</data>
+      <data key="d17">LINESTRING (118.7771352 32.0891759, 118.777714 32.0891804, 118.7787915 32.0891556)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">9.363079308370773</data>
+    </edge>
+    <edge source="1218636293" target="1067152499" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">178.7242553558262</data>
+      <data key="d14">60.0</data>
+      <data key="d15">10.723455321349572</data>
+    </edge>
+    <edge source="1218636296" target="4226779509" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">6.725222621022704</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.4035133572613622</data>
+    </edge>
+    <edge source="1218636296" target="1067152497" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">161.00557536714234</data>
+      <data key="d14">60.0</data>
+      <data key="d15">9.66033452202854</data>
+    </edge>
+    <edge source="1545357307" target="6418701059" id="0">
+      <data key="d7">[74663697, 884923090, 884923091]</data>
+      <data key="d8">primary</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">70.72360254346151</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7787472 32.0912731, 118.7787461 32.0912132, 118.7787449 32.0911089, 118.7787429 32.0907734, 118.7787397 32.0906371)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.243416152607691</data>
+    </edge>
+    <edge source="1545357308" target="937882916" id="0">
+      <data key="d7">141166582</data>
+      <data key="d8">primary</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">134.9468359260133</data>
+      <data key="d17">LINESTRING (118.7789924 32.0912757, 118.7789901 32.0913983, 118.7789407 32.0915299, 118.7789219 32.0916508, 118.7789167 32.0917811, 118.7788989 32.0920154, 118.778904 32.0922214, 118.7789162 32.0924114, 118.7789061 32.0924871)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">8.0968101555608</data>
+    </edge>
+    <edge source="1545357308" target="1545357326" id="0">
+      <data key="d7">141166605</data>
+      <data key="d8">secondary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">218.62361975672636</data>
+      <data key="d17">LINESTRING (118.7789924 32.0912757, 118.7794675 32.0917765, 118.7805991 32.0919225, 118.7811357 32.0920297)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.117417185403582</data>
+    </edge>
+    <edge source="1777196723" target="4226753244" id="0">
+      <data key="d7">254461619</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">662.9117028623531</data>
+      <data key="d17">LINESTRING (118.7550614 32.0731946, 118.7552135 32.0731966, 118.7554615 32.0732039, 118.7559035 32.0732168, 118.7563654 32.07322, 118.7567358 32.07327, 118.7570452 32.0733634, 118.7574202 32.0734755, 118.7577368 32.0736013, 118.7581021 32.0737403, 118.7582718 32.0738174, 118.7584704 32.0739063, 118.7585751 32.0740915, 118.7587693 32.0742488, 118.7591188 32.074557, 118.7598102 32.0751206, 118.7611127 32.0762359)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">39.77470217174119</data>
+    </edge>
+    <edge source="2515884717" target="6418701011" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">145.27435904045</data>
+      <data key="d14">60.0</data>
+      <data key="d15">8.716461542427</data>
+    </edge>
+    <edge source="2515884717" target="1067152470" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">8.924643959174896</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.5354786375504937</data>
+    </edge>
+    <edge source="2515884717" target="3763449974" id="0">
+      <data key="d7">81516124</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">387.31590914883446</data>
+      <data key="d17">LINESTRING (118.7747201 32.0892325, 118.7745261 32.0892356, 118.7740276 32.0892645, 118.7738763 32.089276, 118.7734475 32.0892859, 118.7730393 32.0892843, 118.7723565 32.0892572, 118.7707766 32.0891748, 118.7706095 32.0891668)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">23.238954548930067</data>
+    </edge>
+    <edge source="2520622439" target="1038241984" id="0">
+      <data key="d7">244790143</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">43.82069379976714</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.6292416279860285</data>
+    </edge>
+    <edge source="2520622439" target="2593548685" id="0">
+      <data key="d7">[244790136, 142846717]</data>
+      <data key="d16">yes</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">106.42157423140726</data>
+      <data key="d17">LINESTRING (118.7630233 32.0794562, 118.7632478 32.0792107, 118.7636377 32.0786531)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.385294453884436</data>
+    </edge>
+    <edge source="2593548653" target="2602857730" id="0">
+      <data key="d7">[1096484363, 253432203, 1096484364, 253432213]</data>
+      <data key="d8">trunk</data>
+      <data key="d9">3</data>
+      <data key="d19">60</data>
+      <data key="d10">内环北线</data>
+      <data key="d11">True</data>
+      <data key="d18">yes</data>
+      <data key="d12">False</data>
+      <data key="d13">1251.8135496060277</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7581949 32.0739392, 118.7587083 32.074344, 118.759618 32.0750349, 118.760503 32.0758188, 118.761555 32.0767148, 118.7623751 32.07735, 118.7631246 32.0780062, 118.7636765 32.0784952, 118.7644556 32.078989, 118.7648212 32.0791205, 118.765239 32.0792494, 118.7657099 32.0793173, 118.7661518 32.0793654, 118.7674756 32.0793667, 118.7679272 32.0793721, 118.769205 32.0794057, 118.7697367 32.0794197, 118.7697993 32.0794213)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">75.10881297636166</data>
+    </edge>
+    <edge source="2593548685" target="1038241978" id="0">
+      <data key="d7">142846717</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">24.11915981932003</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.4471495891592019</data>
+    </edge>
+    <edge source="2593548685" target="4319069421" id="0">
+      <data key="d7">166259612</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">63.13247092882212</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.7879482557293276</data>
+    </edge>
+    <edge source="2593548685" target="2520622439" id="0">
+      <data key="d7">[244790136, 142846717]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">三牌楼大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">106.42157423140726</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7636377 32.0786531, 118.7632478 32.0792107, 118.7630233 32.0794562)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.385294453884436</data>
+    </edge>
+    <edge source="2593548686" target="1067135951" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">516.4589460779946</data>
+      <data key="d14">60.0</data>
+      <data key="d15">30.987536764679675</data>
+    </edge>
+    <edge source="2593548686" target="4226753233" id="0">
+      <data key="d7">254461629</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">16.222417456582207</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9733450473949323</data>
+    </edge>
+    <edge source="2593548691" target="3881442031" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">273.2962266371512</data>
+      <data key="d17">LINESTRING (118.775457 32.0794298, 118.7768313 32.0794634, 118.7783564 32.0795037)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.397773598229072</data>
+    </edge>
+    <edge source="2602828277" target="1038236651" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">31.118045998938232</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.8670827599362938</data>
+    </edge>
+    <edge source="2602828277" target="1067141182" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">84.75425490583612</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.085255294350167</data>
+    </edge>
+    <edge source="2602828277" target="5521715067" id="0">
+      <data key="d7">166259612</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">179.86500100712425</data>
+      <data key="d17">LINESTRING (118.7674004 32.0795407, 118.7661515 32.0795204, 118.7654958 32.0794303)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">10.791900060427455</data>
+    </edge>
+    <edge source="2602857730" target="9324306384" id="0">
+      <data key="d7">1010633279</data>
+      <data key="d8">trunk_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">85.49078382074131</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.129447029244479</data>
+    </edge>
+    <edge source="2602857730" target="9324306386" id="0">
+      <data key="d7">318477205</data>
+      <data key="d8">trunk</data>
+      <data key="d10">内环北线</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">274.0808521770853</data>
+      <data key="d17">LINESTRING (118.7697993 32.0794213, 118.7717747 32.0794493, 118.7727079 32.0794641)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.44485113062512</data>
+    </edge>
+    <edge source="2847860755" target="3709080252" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">402.34906927620125</data>
+      <data key="d17">LINESTRING (118.7789743 32.0798302, 118.7789832 32.0800378, 118.7789827 32.0834486)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">24.140944156572075</data>
+    </edge>
+    <edge source="3064289178" target="1038205827" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">411.5779108896824</data>
+      <data key="d17">LINESTRING (118.7787723 32.0834474, 118.7787714 32.0810261, 118.7787711 32.0800779, 118.778766 32.079746)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">24.694674653380947</data>
+    </edge>
+    <edge source="3199829580" target="4226779501" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">8.361875603078579</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.5017125361847147</data>
+    </edge>
+    <edge source="3199829581" target="3199829580" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">179.04650449997058</data>
+      <data key="d14">60.0</data>
+      <data key="d15">10.742790269998235</data>
+    </edge>
+    <edge source="3206148227" target="2515884717" id="0">
+      <data key="d7">[81517539, 81516124]</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">227.13335563179493</data>
+      <data key="d17">LINESTRING (118.7771309 32.0892592, 118.7762479 32.08925, 118.7750051 32.0892326, 118.7748177 32.089231, 118.7747201 32.0892325)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.628001337907696</data>
+    </edge>
+    <edge source="3239093497" target="2593548686" id="0">
+      <data key="d7">142846712</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">25.828287983641363</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.549697279018482</data>
+    </edge>
+    <edge source="3239093497" target="1038241978" id="0">
+      <data key="d7">142846715</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">336.0062901898022</data>
+      <data key="d17">LINESTRING (118.7612388 32.0763422, 118.7624529 32.0773229, 118.7631196 32.0778902, 118.7637725 32.0784687)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">20.160377411388133</data>
+    </edge>
+    <edge source="3240518501" target="937622806" id="0">
+      <data key="d7">424873689</data>
+      <data key="d8">primary</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">30.64000068335909</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.8384000410015455</data>
+    </edge>
+    <edge source="3240518501" target="949855721" id="0">
+      <data key="d7">424873689</data>
+      <data key="d8">primary</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">62.440093531307106</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.7464056118784264</data>
+    </edge>
+    <edge source="3240618297" target="949917606" id="0">
+      <data key="d7">89565794</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">10.409480082748914</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6245688049649348</data>
+    </edge>
+    <edge source="3240618297" target="778792710" id="0">
+      <data key="d7">81516124</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">221.00722563102798</data>
+      <data key="d17">LINESTRING (118.7677956 32.089869, 118.7674735 32.0900421, 118.7670206 32.0902846, 118.7666464 32.0904819, 118.766038 32.0908668, 118.7658636 32.0909965)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.26043353786168</data>
+    </edge>
+    <edge source="3260948091" target="949961680" id="0">
+      <data key="d7">81517539</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">13.063991429742947</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.7838394857845769</data>
+    </edge>
+    <edge source="3260948091" target="4226779508" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">12.578548988550354</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.7547129393130213</data>
+    </edge>
+    <edge source="3260948092" target="3260948091" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">12.002839453241368</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.720170367194482</data>
+    </edge>
+    <edge source="3276827491" target="3276827493" id="0">
+      <data key="d7">1096474710</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">13.206535255536023</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.7923921153321614</data>
+    </edge>
+    <edge source="3276827491" target="949855689" id="0">
+      <data key="d7">81513052</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">781.1863816300774</data>
+      <data key="d17">LINESTRING (118.7747922 32.0924907, 118.7745383 32.0925501, 118.7741853 32.0925998, 118.773708 32.0926486, 118.7731331 32.0926809, 118.7729264 32.0926899, 118.7722405 32.0927394, 118.771774 32.0927633, 118.7715167 32.0927768, 118.7712875 32.0928026, 118.7709393 32.0928688, 118.7706927 32.0929261, 118.7703111 32.0930425, 118.769961 32.0931538, 118.7696609 32.0932758, 118.7691851 32.0934626, 118.7687521 32.0936208, 118.7682791 32.0937918, 118.7678163 32.0939702, 118.7671916 32.0941819, 118.7667794 32.0943003)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">46.87118289780465</data>
+    </edge>
+    <edge source="3276827493" target="3276827491" id="0">
+      <data key="d7">1096474710</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">13.206535255536023</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.7923921153321614</data>
+    </edge>
+    <edge source="3276827493" target="937620593" id="0">
+      <data key="d7">81513193</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">78.9230272191438</data>
+      <data key="d17">LINESTRING (118.774713 32.0923927, 118.7747645 32.0923815, 118.7750324 32.0922863, 118.7754967 32.0921418)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.735381633148629</data>
+    </edge>
+    <edge source="3276827493" target="6418701011" id="0">
+      <data key="d7">[1096474710, 1096474711]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">206.58471487503215</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.774713 32.0923927, 118.7745447 32.0915917, 118.7745898 32.0909847, 118.7746232 32.0905364)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.39508289250193</data>
+    </edge>
+    <edge source="3311940056" target="29571640" id="0">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">63.81391408465253</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.828834845079152</data>
+    </edge>
+    <edge source="3496207357" target="6994417362" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">56.229440799117356</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.3737664479470415</data>
+    </edge>
+    <edge source="3709080252" target="3199829581" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">201.01868451962244</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.061121071177347</data>
+    </edge>
+    <edge source="3763449970" target="9324306389" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">52.2205108080911</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.133230648485466</data>
+    </edge>
+    <edge source="3763449973" target="1067152470" id="0">
+      <data key="d7">81539176</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">387.1075674228746</data>
+      <data key="d17">LINESTRING (118.7706177 32.0890874, 118.7707729 32.0890948, 118.7723528 32.0891772, 118.7730356 32.0892043, 118.7734438 32.0892059, 118.7738726 32.089196, 118.7740239 32.0891845, 118.7745224 32.0891556, 118.7747261 32.0891524)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">23.226454045372474</data>
+    </edge>
+    <edge source="3763449974" target="3240618297" id="0">
+      <data key="d7">81516124</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">276.348143365849</data>
+      <data key="d17">LINESTRING (118.7706095 32.0891668, 118.770321 32.0891531, 118.7700754 32.0891617, 118.7698484 32.089175, 118.7696699 32.0891933, 118.7694681 32.0892273, 118.7692337 32.089268, 118.7690041 32.0893197, 118.7688656 32.0893661, 118.7685233 32.0894939, 118.7679974 32.0897407, 118.7677956 32.089869)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.580888601950942</data>
+    </edge>
+    <edge source="3881440583" target="1038201629" id="0">
+      <data key="d7">422957213</data>
+      <data key="d8">trunk_link</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">33.26380201286204</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.9958281207717223</data>
+    </edge>
+    <edge source="3881440583" target="3881440586" id="0">
+      <data key="d7">384788289</data>
+      <data key="d8">trunk_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">28.109788343862597</data>
+      <data key="d17">LINESTRING (118.7793236 32.0797603, 118.7793035 32.0796829, 118.7793056 32.0795985, 118.7793423 32.079508)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.686587300631756</data>
+    </edge>
+    <edge source="3881440586" target="4226753258" id="0">
+      <data key="d7">558851276</data>
+      <data key="d8">trunk_link</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">51.85813944509612</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.1114883667057676</data>
+    </edge>
+    <edge source="3881442031" target="1038205828" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">39.66045771661914</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.379627462997149</data>
+    </edge>
+    <edge source="3881442031" target="3881442034" id="0">
+      <data key="d7">384788446</data>
+      <data key="d8">primary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">26.20900085112235</data>
+      <data key="d17">LINESTRING (118.7783564 32.0795037, 118.7783746 32.079583, 118.7783746 32.0796674, 118.7782724 32.0797284)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.572540051067341</data>
+    </edge>
+    <edge source="3881442034" target="1067152478" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">268.21266375406964</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.09275982524418</data>
+    </edge>
+    <edge source="3906438550" target="305371123" id="0">
+      <data key="d7">553681859</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">1616.4564416803648</data>
+      <data key="d17">LINESTRING (118.7787886 32.0759215, 118.7787975 32.0736889, 118.7787977 32.0736465, 118.7788029 32.0721639, 118.7788056 32.0713868, 118.7788059 32.0713395, 118.7788141 32.0701338, 118.7788366 32.0668272, 118.7787477 32.0650167, 118.7787517 32.0648013, 118.7787643 32.0646441, 118.7787836 32.0635845, 118.7788181 32.0613844)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">96.9873865008219</data>
+    </edge>
+    <edge source="4148126144" target="1067152497" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">231.0130427717326</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.860782566303955</data>
+    </edge>
+    <edge source="4148126144" target="1067152478" id="0">
+      <data key="d7">[1191601261, 91830549, 1191601262]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">393.7399654905502</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7751334 32.0832279, 118.7753324 32.0808253, 118.7753907 32.0801294, 118.7754046 32.0799371, 118.7754259 32.0796956)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">23.624397929433016</data>
+    </edge>
+    <edge source="4226753210" target="3239093499" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">402.40867938038735</data>
+      <data key="d14">60.0</data>
+      <data key="d15">24.144520762823245</data>
+    </edge>
+    <edge source="4226753222" target="3239093497" id="0">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">33.60937746321524</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.0165626477929144</data>
+    </edge>
+    <edge source="4226753229" target="10951684477" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">95.96931555575375</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.758158933345225</data>
+    </edge>
+    <edge source="4226753231" target="9699928488" id="1">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">348.1137087982884</data>
+      <data key="d17">LINESTRING (118.7639323 32.0737824, 118.7647121 32.0731252, 118.7665097 32.0715394)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">20.886822527897305</data>
+    </edge>
+    <edge source="4226753233" target="4226753244" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">25.274886053988755</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.5164931632393253</data>
+    </edge>
+    <edge source="4226753233" target="1777196752" id="0">
+      <data key="d7">254461629</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">644.5807653165521</data>
+      <data key="d17">LINESTRING (118.7609277 32.0764005, 118.7597112 32.0753167, 118.7592629 32.074947, 118.7587558 32.0745483, 118.7583219 32.0742917, 118.7580531 32.0741409, 118.7578739 32.0740419, 118.7575316 32.0738944, 118.7571086 32.0737172, 118.7566161 32.0735927, 118.7559669 32.073486, 118.7555287 32.0734744, 118.7550111 32.0734904)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">38.67484591899312</data>
+    </edge>
+    <edge source="4226753235" target="3881440583" id="0">
+      <data key="d7">422957213</data>
+      <data key="d8">trunk_link</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">92.65582170804088</data>
+      <data key="d14">60.0</data>
+      <data key="d15">5.5593493024824525</data>
+    </edge>
+    <edge source="4226753237" target="9699928490" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">53.911531970377155</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.2346919182226292</data>
+    </edge>
+    <edge source="4226753240" target="8516261435" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">241.68836677997348</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.50130200679841</data>
+    </edge>
+    <edge source="4226753244" target="3239093497" id="0">
+      <data key="d7">254461619</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">16.759341642153288</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.0055604985291975</data>
+    </edge>
+    <edge source="4226753244" target="4226753247" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">149.46887957254347</data>
+      <data key="d17">LINESTRING (118.7611127 32.0762359, 118.7613964 32.0759886, 118.7620115 32.0754413, 118.7622097 32.0752649)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">8.96813277435261</data>
+    </edge>
+    <edge source="4226753247" target="4226753231" id="1">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">231.33951951381354</data>
+      <data key="d17">LINESTRING (118.7622097 32.0752649, 118.7627349 32.0747965, 118.7639323 32.0737824)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.880371170828813</data>
+    </edge>
+    <edge source="4226753249" target="4631597350" id="1">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">274.7598708323412</data>
+      <data key="d17">LINESTRING (118.7678706 32.0706356, 118.7677743 32.0707247, 118.7672703 32.0711672, 118.7671185 32.0713053, 118.7668487 32.071426, 118.7665473 32.0715718, 118.7657188 32.0723032)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.485592249940474</data>
+    </edge>
+    <edge source="4226779495" target="1218636293" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">8.09502402320579</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.48570144139234733</data>
+    </edge>
+    <edge source="4226779501" target="3260948092" id="0">
+      <data key="d7">558851273</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">245.90824903145463</data>
+      <data key="d17">LINESTRING (118.7789886 32.0869418, 118.7789346 32.088885, 118.7789454 32.089153)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.754494941887279</data>
+    </edge>
+    <edge source="4226779503" target="949961680" id="0">
+      <data key="d7">422959987</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">13.794705911803003</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8276823547081802</data>
+    </edge>
+    <edge source="4226779508" target="921410186" id="0">
+      <data key="d7">422959989</data>
+      <data key="d8">primary</data>
+      <data key="d9">5</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">120.18969837876281</data>
+      <data key="d17">LINESTRING (118.7789243 32.0893729, 118.77894 32.0902419, 118.7789408 32.0904537)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.211381902725769</data>
+    </edge>
+    <edge source="4226779509" target="1067152470" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">261.17469563871174</data>
+      <data key="d14">60.0</data>
+      <data key="d15">15.670481738322707</data>
+    </edge>
+    <edge source="4226779509" target="1218636296" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">6.725222621022704</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.4035133572613622</data>
+    </edge>
+    <edge source="4226859399" target="7256930538" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">358.60463242660745</data>
+      <data key="d14">60.0</data>
+      <data key="d15">21.516277945596446</data>
+    </edge>
+    <edge source="4226859399" target="778792704" id="0">
+      <data key="d7">424713229</data>
+      <data key="d8">secondary</data>
+      <data key="d9">3</data>
+      <data key="d10">察哈尔路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">15.514549722042828</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9308729833225696</data>
+    </edge>
+    <edge source="4226859404" target="4226859399" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">13.390060292326964</data>
+      <data key="d17">LINESTRING (118.7542545 32.082193, 118.7543115 32.0821444, 118.7543547 32.0821076)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.803403617539618</data>
+    </edge>
+    <edge source="4226859404" target="9194942851" id="0">
+      <data key="d7">422967076</data>
+      <data key="d8">secondary</data>
+      <data key="d9">3</data>
+      <data key="d10">察哈尔路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">1366.895874659463</data>
+      <data key="d17">LINESTRING (118.7542545 32.082193, 118.7532309 32.0813229, 118.7523663 32.0807876, 118.7520457 32.0805727, 118.7508709 32.079937, 118.7507676 32.0798651, 118.7506372 32.0797645, 118.749784 32.0789948, 118.7495887 32.0788494, 118.7492074 32.0786347, 118.7488686 32.0784571, 118.7486152 32.0783452, 118.7476626 32.0778917, 118.7473581 32.0777927, 118.7469568 32.0777006, 118.7467458 32.0776669, 118.7463623 32.0776182, 118.7460428 32.0776096, 118.7457381 32.0776347, 118.7455622 32.0776547, 118.7450951 32.0777484, 118.7449862 32.0777661, 118.7448663 32.0777717, 118.7447555 32.0777636, 118.7446285 32.0777431, 118.7445626 32.0777275, 118.7444613 32.0776969, 118.7442264 32.0775645, 118.7429698 32.0767605, 118.7427938 32.0766545, 118.7424939 32.0765138, 118.7423238 32.076477, 118.7421294 32.0764474, 118.7419456 32.076441, 118.7417552 32.0764497, 118.7416211 32.0764622, 118.7413998 32.0764941)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">82.01375247956778</data>
+    </edge>
+    <edge source="4226859422" target="11876544529" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">71.80238552981785</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.3081431317890715</data>
+    </edge>
+    <edge source="4226859422" target="4226859404" id="0">
+      <data key="d7">422967076</data>
+      <data key="d8">secondary</data>
+      <data key="d9">3</data>
+      <data key="d10">察哈尔路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">15.518438249571863</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9311062949743119</data>
+    </edge>
+    <edge source="4226875673" target="4226876603" id="0">
+      <data key="d7">81515929</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">9.44957882441052</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.5669747294646311</data>
+    </edge>
+    <edge source="4226875673" target="4226876660" id="0">
+      <data key="d7">777614168</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">16.549340075600984</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9929604045360589</data>
+    </edge>
+    <edge source="4226876603" target="778792710" id="0">
+      <data key="d7">81514536</data>
+      <data key="d8">secondary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">16.20266139590227</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9721596837541362</data>
+    </edge>
+    <edge source="4226876603" target="949917606" id="0">
+      <data key="d7">81515929</data>
+      <data key="d8">secondary</data>
+      <data key="d10">黑龙江路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">230.73837477895248</data>
+      <data key="d17">LINESTRING (118.7657092 32.0909323, 118.7659798 32.0907124, 118.7666199 32.0904151, 118.7673027 32.090029, 118.7677493 32.089784)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.84430248673715</data>
+    </edge>
+    <edge source="4226876660" target="4226876689" id="0">
+      <data key="d7">[422970667, 777614167]</data>
+      <data key="d8">secondary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">602.4460688568371</data>
+      <data key="d17">LINESTRING (118.7655261 32.0910397, 118.7651038 32.0908264, 118.7648937 32.0907474, 118.7647637 32.090702, 118.7646336 32.0906566, 118.7644529 32.0905477, 118.7641903 32.0903955, 118.7606633 32.0875211)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">36.14676413141022</data>
+    </edge>
+    <edge source="4226876676" target="778792706" id="0">
+      <data key="d7">91206547</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">铁路北街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">10.93976972242058</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6563861833452348</data>
+    </edge>
+    <edge source="4226876676" target="4226859422" id="0">
+      <data key="d7">422970666</data>
+      <data key="d8">secondary</data>
+      <data key="d9">2</data>
+      <data key="d10">察哈尔路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">283.14051554553663</data>
+      <data key="d17">LINESTRING (118.7565182 32.0840726, 118.7544402 32.0823544, 118.7543626 32.0822983)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.9884309327322</data>
+    </edge>
+    <edge source="4226876682" target="949889871" id="0">
+      <data key="d7">81514535</data>
+      <data key="d8">tertiary</data>
+      <data key="d9">2</data>
+      <data key="d10">钟阜路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">234.1515027026201</data>
+      <data key="d17">LINESTRING (118.7662169 32.0921381, 118.7664741 32.0930408, 118.76674 32.0939201, 118.7668221 32.0941805)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.049090162157205</data>
+    </edge>
+    <edge source="4226876689" target="778792707" id="0">
+      <data key="d7">424689534</data>
+      <data key="d8">tertiary_link</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">10.175315127532482</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6105189076519489</data>
+    </edge>
+    <edge source="4319069421" target="2593548686" id="0">
+      <data key="d7">166259612</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">278.3571021004846</data>
+      <data key="d14">60.0</data>
+      <data key="d15">16.701426126029077</data>
+    </edge>
+    <edge source="4417139214" target="4226753240" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">15.608485825177315</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.9365091495106389</data>
+    </edge>
+    <edge source="4417143860" target="339329838" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">69.11335871000456</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.146801522600273</data>
+    </edge>
+    <edge source="4631597350" target="29571632" id="1">
+      <data key="d7">142846710</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">480.8104425755995</data>
+      <data key="d17">LINESTRING (118.7657188 32.0723032, 118.7647438 32.073159, 118.7641465 32.0738967, 118.7629772 32.0748857, 118.7622766 32.0754953)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">28.848626554535972</data>
+    </edge>
+    <edge source="5344286052" target="1038201637" id="0">
+      <data key="d7">89562363</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">401.7380792703175</data>
+      <data key="d14">60.0</data>
+      <data key="d15">24.104284756219048</data>
+    </edge>
+    <edge source="5521715049" target="8714801300" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">52.70668525362994</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.162401115217796</data>
+    </edge>
+    <edge source="5521715049" target="5521715050" id="0">
+      <data key="d7">[777614152, 89565794, 777614151]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">209.4210594311612</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7674103 32.0817272, 118.7674106 32.0818196, 118.767448 32.0826236, 118.7674655 32.0830004, 118.7674648 32.08361)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.565263565869673</data>
+    </edge>
+    <edge source="5521715050" target="5521715049" id="0">
+      <data key="d7">[777614152, 89565794, 777614151]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">209.4210594311612</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7674648 32.08361, 118.7674655 32.0830004, 118.767448 32.0826236, 118.7674106 32.0818196, 118.7674103 32.0817272)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.565263565869673</data>
+    </edge>
+    <edge source="5521715050" target="1067152448" id="0">
+      <data key="d7">89565794</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">199.3699908534142</data>
+      <data key="d17">LINESTRING (118.7674648 32.08361, 118.7674643 32.0840559, 118.7674276 32.0850938, 118.7673987 32.0854021)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">11.962199451204851</data>
+    </edge>
+    <edge source="5521715067" target="2593548685" id="0">
+      <data key="d7">166259612</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">模范中路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">195.23430958767935</data>
+      <data key="d17">LINESTRING (118.7654958 32.0794303, 118.7651745 32.0793861, 118.7643198 32.0790912, 118.7636377 32.0786531)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">11.714058575260761</data>
+    </edge>
+    <edge source="5522525838" target="1067141183" id="0">
+      <data key="d7">89566364</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">广东路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">237.14202688639375</data>
+      <data key="d14">60.0</data>
+      <data key="d15">14.228521613183625</data>
+    </edge>
+    <edge source="5522525838" target="778792707" id="0">
+      <data key="d7">[244790144, 244790138, 89566364]</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">广东路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">589.0541939680296</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7623148 32.0823237, 118.7621668 32.0832029, 118.7621217 32.0834708, 118.7616155 32.0857301, 118.7607278 32.0874477)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">35.343251638081775</data>
+    </edge>
+    <edge source="6024742246" target="1038241978" id="0">
+      <data key="d7">89566365</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">马台街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">341.34757980976644</data>
+      <data key="d17">LINESTRING (118.7658655 32.075963, 118.7651469 32.0766652, 118.7640096 32.0781198, 118.7637725 32.0784687)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">20.480854788585987</data>
+    </edge>
+    <edge source="6024742246" target="1038237006" id="0">
+      <data key="d7">89566365</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">马台街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">218.92974541292534</data>
+      <data key="d17">LINESTRING (118.7658655 32.075963, 118.7659515 32.0758834, 118.7663766 32.0754782, 118.7674106 32.0744925)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">13.13578472477552</data>
+    </edge>
+    <edge source="6312113725" target="4226753233" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">327.69645100090787</data>
+      <data key="d14">60.0</data>
+      <data key="d15">19.661787060054472</data>
+    </edge>
+    <edge source="6418701011" target="2515884717" id="0">
+      <data key="d7">91830549</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">145.27435904045</data>
+      <data key="d14">60.0</data>
+      <data key="d15">8.716461542427</data>
+    </edge>
+    <edge source="6418701011" target="3276827493" id="0">
+      <data key="d7">[1096474710, 1096474711]</data>
+      <data key="d16">yes</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">金贸大街</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">206.58471487503215</data>
+      <data key="d17">LINESTRING (118.7746232 32.0905364, 118.7745898 32.0909847, 118.7745447 32.0915917, 118.774713 32.0923927)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.39508289250193</data>
+    </edge>
+    <edge source="6418701059" target="8229103668" id="0">
+      <data key="d7">884923090</data>
+      <data key="d8">primary</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">3.7480321017010176</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.22488192610206106</data>
+    </edge>
+    <edge source="6994417362" target="9324306385" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">10.571741028116854</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.6343044616870113</data>
+    </edge>
+    <edge source="6994417368" target="2602828277" id="0">
+      <data key="d7">[1096484360, 558851274, 166259612, 1096484359]</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">['新模范马路', '模范中路']</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">284.51356839989944</data>
+      <data key="d16">yes</data>
+      <data key="d17">LINESTRING (118.7704186 32.0796233, 118.7697474 32.0796075, 118.7692158 32.0795951, 118.7682713 32.0795729, 118.7674004 32.0795407)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">17.070814103993968</data>
+    </edge>
+    <edge source="7256930538" target="6312113725" id="1">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">200.42784872499817</data>
+      <data key="d17">LINESTRING (118.7570382 32.0798205, 118.7571202 32.0797506, 118.7585087 32.078518)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.02567092349989</data>
+    </edge>
+    <edge source="8227329141" target="949893739" id="0">
+      <data key="d7">81512933</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">324.3147359081176</data>
+      <data key="d17">LINESTRING (118.7633513 32.0950043, 118.7634639 32.0949764, 118.7661146 32.0943505, 118.7666677 32.0942213)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">19.458884154487055</data>
+    </edge>
+    <edge source="8227329150" target="937612744" id="0">
+      <data key="d7">80340604</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary</data>
+      <data key="d20">roundabout</data>
+      <data key="d10">中央门立交桥</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">19.743563578197726</data>
+      <data key="d17">LINESTRING (118.7783862 32.0919864, 118.7783813 32.0918972, 118.7783995 32.0918092)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.1846138146918634</data>
+    </edge>
+    <edge source="8227329150" target="937621526" id="0">
+      <data key="d7">[80341376, 884923656]</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary_link</data>
+      <data key="d10">建宁路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">172.1253689147029</data>
+      <data key="d17">LINESTRING (118.7783862 32.0919864, 118.7780523 32.0919977, 118.777616 32.0919846, 118.7771775 32.092005, 118.776942 32.0920297, 118.7765671 32.0921316)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">10.327522134882175</data>
+    </edge>
+    <edge source="8229089993" target="937612738" id="0">
+      <data key="d7">141166596</data>
+      <data key="d16">yes</data>
+      <data key="d8">primary_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">125.47990569116493</data>
+      <data key="d17">LINESTRING (118.7806383 32.0921865, 118.7798552 32.0920981, 118.7793139 32.0920661)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">7.528794341469896</data>
+    </edge>
+    <edge source="8229103668" target="937878220" id="0">
+      <data key="d7">884923090</data>
+      <data key="d8">primary</data>
+      <data key="d10">中央路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">18.386511546568133</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.103190692794088</data>
+    </edge>
+    <edge source="8229103675" target="937618469" id="0">
+      <data key="d7">[884923097, 80366877]</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中央北路</data>
+      <data key="d11">True</data>
+      <data key="d18">yes</data>
+      <data key="d12">False</data>
+      <data key="d13">109.98072577337192</data>
+      <data key="d17">LINESTRING (118.7788951 32.0944348, 118.7788385 32.0943306, 118.7788193 32.0942901, 118.7787857 32.0942289, 118.7787674 32.0941955, 118.7787109 32.0940842, 118.7786706 32.0939633, 118.7786063 32.0937723, 118.7785934 32.0936584, 118.7785718 32.0934844)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.598843546402315</data>
+    </edge>
+    <edge source="8516261435" target="13661769441" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">49.98167685535849</data>
+      <data key="d14">60.0</data>
+      <data key="d15">2.9989006113215093</data>
+    </edge>
+    <edge source="8516261446" target="4226859404" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">210.77412115647024</data>
+      <data key="d14">60.0</data>
+      <data key="d15">12.646447269388215</data>
+    </edge>
+    <edge source="8714801300" target="1067141182" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">False</data>
+      <data key="d13">105.66911816181332</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.3401470897087995</data>
+    </edge>
+    <edge source="8714801300" target="5521715049" id="0">
+      <data key="d7">777614151</data>
+      <data key="d8">tertiary</data>
+      <data key="d10">南瑞路</data>
+      <data key="d11">False</data>
+      <data key="d12">True</data>
+      <data key="d13">52.70668525362994</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.162401115217796</data>
+    </edge>
+    <edge source="9194942850" target="4226859399" id="0">
+      <data key="d7">424713229</data>
+      <data key="d8">secondary</data>
+      <data key="d9">3</data>
+      <data key="d10">察哈尔路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">1376.427027029566</data>
+      <data key="d17">LINESTRING (118.7413824 32.0764145, 118.7415889 32.0763849, 118.7417257 32.0763736, 118.7419269 32.0763647, 118.7421522 32.0763849, 118.7423399 32.0764099, 118.7425343 32.0764375, 118.7427968 32.0765629, 118.7430448 32.0767011, 118.744224 32.0774747, 118.7445043 32.0776433, 118.7445633 32.0776669, 118.7446809 32.0776946, 118.7447812 32.0777072, 118.7448906 32.0777137, 118.7449877 32.0777076, 118.7455583 32.0775824, 118.7459417 32.0775376, 118.7461831 32.0775265, 118.746366 32.0775325, 118.7465759 32.077545, 118.7466148 32.0775495, 118.7467903 32.0775702, 118.74696 32.0776047, 118.7473596 32.0776939, 118.747695 32.0778003, 118.7486295 32.078217, 118.7488807 32.0783271, 118.7492609 32.078561, 118.7496702 32.0787835, 118.7498374 32.0788999, 118.7500526 32.0790852, 118.7507045 32.0796921, 118.7508368 32.0797929, 118.7509136 32.0798439, 118.7512233 32.0800094, 118.7521058 32.0804937, 118.7533226 32.0812313, 118.7543547 32.0821076)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">82.58562162177397</data>
+    </edge>
+    <edge source="9324306384" target="3496207357" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">60.748647508496724</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.6449188505098036</data>
+    </edge>
+    <edge source="9324306385" target="9324306386" id="0">
+      <data key="d7">1010633280</data>
+      <data key="d8">trunk_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">62.749635605258334</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.7649781363154995</data>
+    </edge>
+    <edge source="9324306385" target="2593548691" id="0">
+      <data key="d7">75659953</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">320.68193521463127</data>
+      <data key="d17">LINESTRING (118.7720545 32.0793548, 118.7731945 32.0793646, 118.775457 32.0794298)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">19.240916112877876</data>
+    </edge>
+    <edge source="9324306386" target="893240995" id="0">
+      <data key="d7">[318477205, 253432199]</data>
+      <data key="d8">trunk</data>
+      <data key="d10">['玄武湖隧道', '内环北线']</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">1113.4034154377784</data>
+      <data key="d19">60</data>
+      <data key="d18">yes</data>
+      <data key="d17">LINESTRING (118.7727079 32.0794641, 118.7745772 32.0794937, 118.7759658 32.079536, 118.7772019 32.0795771, 118.7807736 32.0796375, 118.7818354 32.0796555, 118.7833045 32.0798083, 118.7844962 32.0801674)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">66.80420492626672</data>
+    </edge>
+    <edge source="9324306387" target="9324306388" id="0">
+      <data key="d7">1010633281</data>
+      <data key="d8">trunk_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">76.73440713527988</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.604064428116793</data>
+    </edge>
+    <edge source="9324306387" target="9324306390" id="0">
+      <data key="d7">89565795</data>
+      <data key="d8">trunk</data>
+      <data key="d10">内环北线</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">252.65790176530803</data>
+      <data key="d17">LINESTRING (118.7726938 32.0795592, 118.7713079 32.079536, 118.7700126 32.079517)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">15.15947410591848</data>
+    </edge>
+    <edge source="9324306388" target="3763449970" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">58.41619332193287</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.5049715993159727</data>
+    </edge>
+    <edge source="9324306389" target="6994417368" id="0">
+      <data key="d7">558851274</data>
+      <data key="d8">primary</data>
+      <data key="d9">4</data>
+      <data key="d10">新模范马路</data>
+      <data key="d11">True</data>
+      <data key="d18">no</data>
+      <data key="d12">False</data>
+      <data key="d13">27.405728358058145</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.6443437014834887</data>
+    </edge>
+    <edge source="9324306389" target="9324306390" id="0">
+      <data key="d7">1010633282</data>
+      <data key="d8">trunk_link</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">66.48500018803817</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.9891000112822903</data>
+    </edge>
+    <edge source="9324306390" target="2593548635" id="0">
+      <data key="d7">[1096484361, 1096484362, 89565795, 253432205]</data>
+      <data key="d8">trunk</data>
+      <data key="d10">内环北线</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">1276.1048455859293</data>
+      <data key="d16">yes</data>
+      <data key="d9">3</data>
+      <data key="d19">60</data>
+      <data key="d18">yes</data>
+      <data key="d17">LINESTRING (118.7700126 32.079517, 118.7697422 32.079513, 118.7693161 32.0795068, 118.7679266 32.0794606, 118.7673334 32.079453, 118.7661875 32.079445, 118.7657311 32.0793994, 118.7652225 32.0793292, 118.7646077 32.0791256, 118.7643775 32.0790403, 118.7636357 32.0785643, 118.7630883 32.0780802, 118.7623753 32.0774659, 118.7613843 32.0767084, 118.7602341 32.0757052, 118.7593445 32.0749228, 118.7587541 32.0744764, 118.7581232 32.0740204)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">76.56629073515576</data>
+    </edge>
+    <edge source="9699928482" target="9699928491" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">14.93129695057571</data>
+      <data key="d14">60.0</data>
+      <data key="d15">0.8958778170345426</data>
+    </edge>
+    <edge source="9699928488" target="9699928489" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">23.787723322045075</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.4272633993227044</data>
+    </edge>
+    <edge source="9699928489" target="9699928482" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">22.92300203853258</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.3753801223119548</data>
+    </edge>
+    <edge source="9699928490" target="4226753210" id="0">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">70.754321868414</data>
+      <data key="d14">60.0</data>
+      <data key="d15">4.2452593121048405</data>
+    </edge>
+    <edge source="9699928491" target="4226753237" id="1">
+      <data key="d7">422957212</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">172.15565618947724</data>
+      <data key="d17">LINESTRING (118.7670522 32.0712379, 118.7672006 32.071124, 118.7677131 32.0706724, 118.767805 32.0705924, 118.76833 32.0701313)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">10.329339371368635</data>
+    </edge>
+    <edge source="10951684477" target="4417139214" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">62.494381837786754</data>
+      <data key="d14">60.0</data>
+      <data key="d15">3.749662910267205</data>
+    </edge>
+    <edge source="11876544529" target="1067141181" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">467.31109768529643</data>
+      <data key="d17">LINESTRING (118.7538349 32.0827642, 118.7528002 32.0836351, 118.7525628 32.083838, 118.751066 32.0851184, 118.750426 32.0856659, 118.7503359 32.085743)</data>
+      <data key="d14">60.0</data>
+      <data key="d15">28.038665861117785</data>
+    </edge>
+    <edge source="11876544530" target="778792704" id="0">
+      <data key="d7">254461625</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">110.51360530451986</data>
+      <data key="d14">60.0</data>
+      <data key="d15">6.630816318271191</data>
+    </edge>
+    <edge source="13661769441" target="8516261446" id="0">
+      <data key="d7">422957211</data>
+      <data key="d8">primary</data>
+      <data key="d9">3</data>
+      <data key="d10">中山北路</data>
+      <data key="d11">True</data>
+      <data key="d12">False</data>
+      <data key="d13">25.72682469073068</data>
+      <data key="d14">60.0</data>
+      <data key="d15">1.5436094814438408</data>
+    </edge>
+    <data key="d0">2026-05-10 15:31:03</data>
+    <data key="d1">OSMnx 2.0.7</data>
+    <data key="d2">epsg:4326</data>
+    <data key="d3">True</data>
+  </graph>
+</graphml>

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "Bash(matlab -batch \"test_RSU_caching\")",
+      "Bash(grep -h \"^function\" *.m)",
+      "Bash(python3 split_functions.py)",
+      "Bash(python3 -c \"print\\('hello'\\)\")",
+      "Bash(python split_functions.py)",
+      "Bash(python split_functions2.py)",
+      "Bash(python split_functions3.py)",
+      "Bash(ls verify_closure*)",
+      "Bash(ls calculate_net_profit*)",
+      "Bash(matlab -nosplash -nodesktop -batch \"main_RSU_caching\")",
+      "Bash(matlab -nosplash -nodesktop -batch \"test_performance\")",
+      "Bash(matlab -version)",
+      "Bash(\"C:\\\\Program Files\\\\MATLAB\\\\R2024a\\\\bin\\\\matlab.exe\" -batch \"main_RSU_caching; exit;\")",
+      "Bash(octave --version)",
+      "Bash(matlab -nodisplay -nosplash -nodesktop -r \"try, run\\('main_RSU_caching.m'\\), catch e, disp\\(e.message\\), end, quit\")"
+    ]
+  }
+}
